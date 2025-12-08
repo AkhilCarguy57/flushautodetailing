@@ -15,13 +15,13 @@
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 5%;
 
-    --primary: 197 71% 42%;
+    --primary: 225 66% 54%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 197 30% 96%;
+    --secondary: 225 30% 96%;
     --secondary-foreground: 0 0% 5%;
 
-    --muted: 200 20% 96%;
+    --muted: 225 20% 96%;
     --muted-foreground: 0 0% 40%;
 
     --accent: 0 0% 8%;
@@ -30,22 +30,22 @@
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 200 20% 90%;
-    --input: 200 20% 90%;
-    --ring: 197 71% 52%;
+    --border: 225 20% 90%;
+    --input: 225 20% 90%;
+    --ring: 225 66% 54%;
 
     --radius: 0.75rem;
 
     /* Custom colors */
-    --sky: 197 71% 42%;
-    --sky-light: 197 80% 55%;
-    --sky-dark: 197 71% 32%;
+    --sky: 225 66% 54%;
+    --sky-light: 225 70% 65%;
+    --sky-dark: 225 66% 44%;
     --black: 0 0% 5%;
     --black-light: 0 0% 20%;
     --white: 0 0% 100%;
 
     /* Gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(197 71% 35%) 0%, hsl(197 80% 45%) 50%, hsl(197 71% 40%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(225 66% 48%) 0%, hsl(225 70% 58%) 50%, hsl(225 66% 52%) 100%);
     --gradient-accent: linear-gradient(135deg, hsl(0 0% 8%) 0%, hsl(0 0% 15%) 100%);
     --gradient-overlay: linear-gradient(180deg, hsla(0 0% 0% / 0.7) 0%, hsla(0 0% 0% / 0.85) 100%);
 
@@ -54,7 +54,7 @@
     --shadow-md: 0 4px 6px -1px hsla(0 0% 0% / 0.1), 0 2px 4px -2px hsla(0 0% 0% / 0.1);
     --shadow-lg: 0 10px 15px -3px hsla(0 0% 0% / 0.1), 0 4px 6px -4px hsla(0 0% 0% / 0.1);
     --shadow-xl: 0 20px 25px -5px hsla(0 0% 0% / 0.1), 0 8px 10px -6px hsla(0 0% 0% / 0.1);
-    --shadow-glow: 0 0 40px hsla(197 71% 52% / 0.3);
+    --shadow-glow: 0 0 40px hsla(225 66% 54% / 0.3);
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -235,9 +235,9 @@
 
 @keyframes pulseGlow {
   0%, 100% { 
-    box-shadow: 0 0 20px hsla(197, 71%, 52%, 0.3);
+    box-shadow: 0 0 20px hsla(225, 66%, 54%, 0.3);
   }
   50% { 
-    box-shadow: 0 0 40px hsla(197, 71%, 52%, 0.5);
+    box-shadow: 0 0 40px hsla(225, 66%, 54%, 0.5);
   }
 }
