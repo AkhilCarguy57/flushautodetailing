@@ -7,55 +7,55 @@
 @layer base {
   :root {
     --background: 0 0% 2%;
-    --foreground: 0 0% 90%;
+    --foreground: 0 0% 85%;
 
     --card: 0 0% 5%;
-    --card-foreground: 0 0% 90%;
+    --card-foreground: 0 0% 80%;
 
     --popover: 0 0% 5%;
-    --popover-foreground: 0 0% 90%;
+    --popover-foreground: 0 0% 80%;
 
-    --primary: 40 72% 45%;
-    --primary-foreground: 0 0% 2%;
+    --primary: 40 65% 42%;
+    --primary-foreground: 0 0% 98%;
 
     --secondary: 0 0% 8%;
-    --secondary-foreground: 0 0% 85%;
+    --secondary-foreground: 0 0% 75%;
 
     --muted: 0 0% 10%;
-    --muted-foreground: 0 0% 55%;
+    --muted-foreground: 0 0% 50%;
 
-    --accent: 40 72% 45%;
-    --accent-foreground: 0 0% 2%;
+    --accent: 0 0% 15%;
+    --accent-foreground: 0 0% 85%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 0 0% 12%;
-    --input: 0 0% 12%;
-    --ring: 40 72% 45%;
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 40 65% 42%;
 
     --radius: 0.75rem;
 
     /* Custom colors */
-    --gold: 40 72% 45%;
-    --gold-light: 40 65% 55%;
-    --gold-dark: 40 75% 35%;
+    --gold: 40 65% 42%;
+    --gold-light: 40 55% 52%;
+    --gold-dark: 40 70% 32%;
     --black: 0 0% 2%;
     --black-light: 0 0% 8%;
-    --white: 0 0% 90%;
+    --white: 0 0% 85%;
 
     /* Gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(0 0% 2%) 0%, hsl(0 0% 5%) 50%, hsl(0 0% 3%) 100%);
-    --gradient-gold: linear-gradient(135deg, hsl(40 72% 40%) 0%, hsl(40 65% 50%) 100%);
-    --gradient-accent: linear-gradient(135deg, hsl(0 0% 5%) 0%, hsl(0 0% 10%) 100%);
-    --gradient-overlay: linear-gradient(180deg, hsla(0 0% 0% / 0.9) 0%, hsla(0 0% 0% / 0.97) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(0 0% 2%) 0%, hsl(0 0% 4%) 50%, hsl(0 0% 2%) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(40 65% 38%) 0%, hsl(40 55% 48%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(0 0% 5%) 0%, hsl(0 0% 8%) 100%);
+    --gradient-overlay: linear-gradient(180deg, hsla(0 0% 0% / 0.92) 0%, hsla(0 0% 0% / 0.98) 100%);
 
     /* Shadows */
-    --shadow-sm: 0 1px 2px 0 hsla(0 0% 0% / 0.4);
-    --shadow-md: 0 4px 6px -1px hsla(0 0% 0% / 0.5), 0 2px 4px -2px hsla(0 0% 0% / 0.4);
-    --shadow-lg: 0 10px 15px -3px hsla(0 0% 0% / 0.5), 0 4px 6px -4px hsla(0 0% 0% / 0.4);
-    --shadow-xl: 0 20px 25px -5px hsla(0 0% 0% / 0.5), 0 8px 10px -6px hsla(0 0% 0% / 0.4);
-    --shadow-glow: 0 0 30px hsla(40 72% 45% / 0.2);
+    --shadow-sm: 0 1px 2px 0 hsla(0 0% 0% / 0.5);
+    --shadow-md: 0 4px 6px -1px hsla(0 0% 0% / 0.6), 0 2px 4px -2px hsla(0 0% 0% / 0.5);
+    --shadow-lg: 0 10px 15px -3px hsla(0 0% 0% / 0.6), 0 4px 6px -4px hsla(0 0% 0% / 0.5);
+    --shadow-xl: 0 20px 25px -5px hsla(0 0% 0% / 0.6), 0 8px 10px -6px hsla(0 0% 0% / 0.5);
+    --shadow-glow: 0 0 20px hsla(40 65% 42% / 0.1);
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -236,9 +236,9 @@
 
 @keyframes pulseGlow {
   0%, 100% { 
-    box-shadow: 0 0 15px hsla(40, 72%, 45%, 0.15);
+    box-shadow: 0 0 10px hsla(40, 65%, 42%, 0.08);
   }
   50% { 
-    box-shadow: 0 0 25px hsla(40, 72%, 45%, 0.25);
+    box-shadow: 0 0 15px hsla(40, 65%, 42%, 0.12);
   }
 }
