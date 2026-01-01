@@ -1,29 +1,29 @@
-import { Droplets, Sparkles, Wind, Building2 } from "lucide-react";
+import { Sparkles, Shield, Droplets, Car } from "lucide-react";
 
 const services = [
   {
-    icon: Droplets,
-    title: "Pressure Washing",
-    description: "Removes oil, stains, gum, dirt, and buildup from parking lots, sidewalks, and building exteriors.",
-    features: ["Parking lots", "Sidewalks", "Building exteriors", "Loading docks"],
-  },
-  {
-    icon: Wind,
-    title: "Soft Washing",
-    description: "Low-pressure, safe cleaning for delicate building surfaces and signage.",
-    features: ["Storefronts", "Signage", "Stucco", "Painted surfaces"],
-  },
-  {
     icon: Sparkles,
-    title: "Window Washing",
-    description: "Streak-free commercial window cleaning for retail and office buildings.",
-    features: ["Interior & exterior", "High-rise capable", "Streak-free", "Safety certified"],
+    title: "Interior Detailing",
+    description: "Deep cleaning of seats, carpets, dashboard, and all interior surfaces for a showroom finish.",
+    features: ["Leather conditioning", "Carpet extraction", "Odor elimination", "Steam cleaning"],
   },
   {
-    icon: Building2,
-    title: "General Commercial Cleaning",
-    description: "Full exterior cleaning programs for restaurants, retail centers, and managed properties.",
-    features: ["Scheduled programs", "Multi-location", "Custom plans", "Property management"],
+    icon: Droplets,
+    title: "Exterior Detailing",
+    description: "Complete exterior wash, clay bar treatment, polish, and wax for lasting protection.",
+    features: ["Hand wash", "Clay bar treatment", "Polish & wax", "Tire dressing"],
+  },
+  {
+    icon: Shield,
+    title: "Ceramic Coating",
+    description: "Professional-grade ceramic coating for long-lasting paint protection and hydrophobic finish.",
+    features: ["5+ year protection", "UV resistance", "Scratch resistance", "Easy maintenance"],
+  },
+  {
+    icon: Car,
+    title: "Paint Correction",
+    description: "Multi-stage polishing to remove swirl marks, scratches, and oxidation from your paint.",
+    features: ["Swirl removal", "Scratch repair", "Oxidation fix", "Gloss restoration"],
   },
 ];
 
@@ -33,14 +33,14 @@ const ServicesSection = () => {
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="inline-block text-accent font-semibold text-sm uppercase tracking-wider mb-4">
+          <span className="inline-block text-primary font-semibold text-sm uppercase tracking-wider mb-4">
             Our Services
           </span>
           <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
-            Exterior Cleaning Done Right
+            Premium Detailing Services
           </h2>
           <p className="text-muted-foreground text-lg">
-            Comprehensive commercial exterior cleaning solutions tailored to your business needs.
+            Comprehensive auto detailing solutions to keep your vehicle looking its absolute best.
           </p>
         </div>
 
@@ -49,12 +49,12 @@ const ServicesSection = () => {
           {services.map((service, index) => (
             <div
               key={service.title}
-              className="group bg-card rounded-2xl p-6 lg:p-8 shadow-md hover:shadow-xl transition-all duration-300 border border-border hover:border-accent/30 animate-fade-up"
+              className="group bg-card rounded-2xl p-6 lg:p-8 shadow-md hover:shadow-xl transition-all duration-300 border border-border hover:border-primary/30 animate-fade-up"
               style={{ animationDelay: `${index * 100}ms` }}
             >
               {/* Icon */}
-              <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-accent/20 group-hover:scale-110 transition-all duration-300">
-                <service.icon className="w-7 h-7 text-primary group-hover:text-accent transition-colors" />
+              <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary/20 group-hover:scale-110 transition-all duration-300">
+                <service.icon className="w-7 h-7 text-primary" />
               </div>
 
               {/* Title */}
@@ -71,7 +71,7 @@ const ServicesSection = () => {
               <ul className="space-y-2">
                 {service.features.map((feature) => (
                   <li key={feature} className="flex items-center gap-2 text-sm text-muted-foreground">
-                    <div className="w-1.5 h-1.5 rounded-full bg-accent" />
+                    <div className="w-1.5 h-1.5 rounded-full bg-primary" />
                     {feature}
                   </li>
                 ))}

@@ -7,28 +7,28 @@ import {
 
 const faqs = [
   {
-    question: "Do you work after hours?",
-    answer: "Yes, we offer evening and overnight cleaning services to minimize disruption to your business operations. We understand that many commercial properties need cleaning done outside of regular business hours.",
+    question: "How long does a full detail take?",
+    answer: "A full interior and exterior detail typically takes 3-5 hours depending on the size and condition of your vehicle. Paint correction and ceramic coating services may take longer.",
+  },
+  {
+    question: "Do you offer mobile detailing?",
+    answer: "Yes! We offer convenient mobile detailing services. We come to your home, office, or any location with our fully equipped mobile setup. All we need is access to a power outlet.",
   },
   {
     question: "How is pricing calculated?",
-    answer: "Pricing is based on the size of the area, type of service required, and accessibility. We provide fast, customized quotes tailored to your specific needs. Contact us for a free estimate.",
+    answer: "Pricing is based on vehicle size, condition, and the services you choose. We offer packages ranging from basic wash and wax to full paint correction and ceramic coating. Contact us for a free quote.",
   },
   {
-    question: "Is soft washing safe for all surfaces?",
-    answer: "Yes, soft washing uses low-pressure techniques and specialized cleaning solutions that are safe for delicate surfaces like stucco, painted areas, and signage while still effectively removing dirt, mold, and buildup.",
+    question: "What products do you use?",
+    answer: "We exclusively use premium, professional-grade products from trusted brands. Our products are safe for all paint types and include eco-friendly options.",
   },
   {
-    question: "Are you fully insured?",
-    answer: "Absolutely. We carry comprehensive general liability insurance and workers' compensation coverage. We're happy to provide certificates of insurance upon request.",
+    question: "How long does ceramic coating last?",
+    answer: "Our professional ceramic coatings provide protection for 2-5+ years depending on the package you choose. We also offer maintenance programs to extend the life of your coating.",
   },
   {
-    question: "How often should commercial properties be cleaned?",
-    answer: "It depends on your property type and foot traffic. High-traffic retail and restaurants often benefit from weekly or bi-weekly service, while offices and warehouses may need monthly maintenance. We'll help you determine the best schedule.",
-  },
-  {
-    question: "Do you offer maintenance contracts?",
-    answer: "Yes, we offer customized maintenance programs with scheduled cleaning at discounted rates. Regular maintenance keeps your property looking its best and can extend the life of your exterior surfaces.",
+    question: "Do you offer any guarantees?",
+    answer: "Absolutely. We stand behind our work with a 100% satisfaction guarantee. If you're not completely happy with any service, we'll make it right.",
   },
 ];
 
@@ -39,14 +39,14 @@ const FAQSection = () => {
         <div className="max-w-3xl mx-auto">
           {/* Section Header */}
           <div className="text-center mb-12">
-            <span className="inline-block text-accent font-semibold text-sm uppercase tracking-wider mb-4">
+            <span className="inline-block text-primary font-semibold text-sm uppercase tracking-wider mb-4">
               FAQ
             </span>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
               Frequently Asked Questions
             </h2>
             <p className="text-muted-foreground text-lg">
-              Get answers to common questions about our commercial cleaning services.
+              Get answers to common questions about our auto detailing services.
             </p>
           </div>
 
@@ -58,7 +58,7 @@ const FAQSection = () => {
                 value={`item-${index}`}
                 className="bg-card border border-border rounded-xl px-6 data-[state=open]:shadow-md transition-shadow"
               >
-                <AccordionTrigger className="text-left font-display font-semibold text-card-foreground hover:text-accent transition-colors py-5">
+                <AccordionTrigger className="text-left font-display font-semibold text-card-foreground hover:text-primary transition-colors py-5">
                   {faq.question}
                 </AccordionTrigger>
                 <AccordionContent className="text-muted-foreground pb-5 leading-relaxed">
