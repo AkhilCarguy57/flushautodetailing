@@ -5,25 +5,25 @@ const services = [
     icon: Sparkles,
     title: "Interior Detailing",
     description: "Deep cleaning of seats, carpets, dashboard, and all interior surfaces for a showroom finish.",
-    features: ["Leather conditioning", "Carpet extraction", "Odor elimination", "Steam cleaning"],
+    features: ["Comprehensive interior vacuum", "Interior surface sanitization", "Interior window cleaning", "Door jam cleaning", "Interior carpet shampoo"],
   },
   {
     icon: Droplets,
     title: "Exterior Detailing",
     description: "Complete exterior wash, clay bar treatment, polish, and wax for lasting protection.",
-    features: ["Hand wash", "Clay bar treatment", "Polish & wax", "Tire dressing"],
+    features: ["Premium hand wash and dry", "Tire shine and dress", "Spray seal wax and protectant", "Exterior window polish"],
   },
   {
     icon: Shield,
-    title: "Ceramic Coating",
+    title: "Premium Upgrades",
     description: "Professional-grade ceramic coating for long-lasting paint protection and hydrophobic finish.",
-    features: ["5+ year protection", "UV resistance", "Scratch resistance", "Easy maintenance"],
+    features: ["Per hair removal", "Exterior trim restoration", "Scratch removal", "Headlight restoration", "Carpet extraction"],
   },
   {
     icon: Car,
-    title: "Paint Correction",
-    description: "Multi-stage polishing to remove swirl marks, scratches, and oxidation from your paint.",
-    features: ["Swirl removal", "Scratch repair", "Oxidation fix", "Gloss restoration"],
+    title: "Signature Shine Restoration Package",
+    description: "Clay bar removes microscopic grit, making a smooth canvas. The paste wax gives a rich wet-look shine. Premium protection that lasts up to 6 months.",
+    features: ["Clay bar", "Hand applied premium carnauba paste wax"],
   },
 ];
 

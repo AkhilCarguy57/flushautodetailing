@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Phone } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const CTASection = () => {
   return (
@@ -30,13 +31,11 @@ const CTASection = () => {
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
-            <Button variant="default" size="xl">
-              Book Your Detail
-              <ArrowRight className="w-5 h-5" />
-            </Button>
-            <Button variant="outline" size="xl">
-              <Phone className="w-5 h-5" />
-              Call (123) 456-7890
+            <Button variant="default" size="xl" asChild>
+              <Link to="/contact">
+                Book Your Detail
+                <ArrowRight className="w-5 h-5" />
+              </Link>
             </Button>
           </div>
 

@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Shield, Clock, Award } from "lucide-react";
+import { Link } from "react-router-dom";
 import heroBg from "@/assets/hero-bg.jpg";
 
 const HeroSection = () => {
@@ -23,12 +24,6 @@ const HeroSection = () => {
       {/* Content */}
       <div className="container mx-auto px-4 relative z-10 py-20">
         <div className="max-w-3xl">
-          {/* Badge */}
-          <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-2 mb-6 animate-fade-up">
-            <Award className="w-4 h-4 text-primary" />
-            <span className="text-foreground/90 text-sm font-medium">Trusted by 1,000+ Car Owners</span>
-          </div>
-
           {/* Headline */}
           <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6 animate-fade-up delay-100">
             Premium Auto Detailing That Makes Your Car{" "}
@@ -37,17 +32,16 @@ const HeroSection = () => {
 
           {/* Subheadline */}
           <p className="text-lg md:text-xl text-foreground/70 mb-8 max-w-2xl leading-relaxed animate-fade-up delay-200">
-            Professional interior and exterior detailing, paint correction, ceramic coating, and protection services. Your car deserves the best.
+            Professional interior and exterior detailing, Rain Repellant, ceramic coating, and protection services. Your car deserves the best.
           </p>
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 mb-12 animate-fade-up delay-300">
-            <Button variant="default" size="xl">
-              Book Your Detail
-              <ArrowRight className="w-5 h-5" />
-            </Button>
-            <Button variant="outline" size="xl" className="border-foreground/20 text-foreground hover:bg-foreground/10">
-              Call (123) 456-7890
+            <Button variant="default" size="xl" asChild>
+              <Link to="/services">
+                Learn More
+                <ArrowRight className="w-5 h-5" />
+              </Link>
             </Button>
           </div>
 

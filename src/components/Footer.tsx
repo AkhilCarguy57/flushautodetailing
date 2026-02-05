@@ -1,7 +1,10 @@
 import { Phone, Mail, MapPin } from "lucide-react";
+import { useState } from "react";
+import { Link } from "react-router-dom";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
+  const [logoError, setLogoError] = useState(false);
 
   return (
     <footer className="bg-card text-card-foreground border-t border-border">
@@ -11,14 +14,23 @@ const Footer = () => {
           {/* Brand Column */}
           <div className="lg:col-span-2">
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-lg bg-primary flex items-center justify-center">
-                <span className="font-display font-bold text-primary-foreground text-lg">F</span>
-              </div>
+              {logoError ? (
+                <div className="w-10 h-10 rounded-lg bg-primary flex items-center justify-center">
+                  <span className="font-display font-bold text-primary-foreground text-lg">F</span>
+                </div>
+              ) : (
+                <img 
+                  src="/inbound4004814645105244857 - Kyle Yan.png" 
+                  alt="Flush Auto Detailing Logo" 
+                  className="h-10 w-auto object-contain"
+                  onError={() => setLogoError(true)}
+                />
+              )}
               <span className="font-display font-bold text-xl">Flush Auto Detailing</span>
             </div>
             <p className="text-muted-foreground mb-6 max-w-md leading-relaxed">
               Premium auto detailing services. Interior detailing, exterior detailing, 
-              ceramic coating, paint correction, and more for car owners who demand excellence.
+              ceramic coating, Rain Repellant, and more for car owners who demand excellence.
             </p>
             <p className="text-primary font-semibold italic">
               "Your Car. Our Passion."
@@ -29,10 +41,10 @@ const Footer = () => {
           <div>
             <h4 className="font-display font-semibold text-lg mb-4">Services</h4>
             <ul className="space-y-3 text-muted-foreground">
-              <li><a href="#services" className="hover:text-primary transition-colors">Interior Detailing</a></li>
-              <li><a href="#services" className="hover:text-primary transition-colors">Exterior Detailing</a></li>
-              <li><a href="#services" className="hover:text-primary transition-colors">Ceramic Coating</a></li>
-              <li><a href="#services" className="hover:text-primary transition-colors">Paint Correction</a></li>
+              <li><Link to="/services" className="hover:text-primary transition-colors">Interior Detailing</Link></li>
+              <li><Link to="/services" className="hover:text-primary transition-colors">Exterior Detailing</Link></li>
+              <li><Link to="/services" className="hover:text-primary transition-colors">Premium Upgrades</Link></li>
+              <li><Link to="/services" className="hover:text-primary transition-colors">Signature Shine Restoration Package</Link></li>
             </ul>
           </div>
 
@@ -43,13 +55,13 @@ const Footer = () => {
               <li>
                 <a href="tel:+1234567890" className="flex items-center gap-3 hover:text-primary transition-colors">
                   <Phone className="w-5 h-5 text-primary" />
-                  (123) 456-7890
+                  (954) 629-3137
                 </a>
               </li>
               <li>
-                <a href="mailto:info@flushautodetailing.com" className="flex items-center gap-3 hover:text-primary transition-colors">
+                <a href="mailto:flushautodetailing@gmail.com" className="flex items-center gap-3 hover:text-primary transition-colors">
                   <Mail className="w-5 h-5 text-primary" />
-                  info@flushautodetailing.com
+                  flushautodetailing@gmail.com
                 </a>
               </li>
               <li className="flex items-start gap-3">
@@ -70,6 +82,16 @@ const Footer = () => {
               <a href="#" className="hover:text-primary transition-colors">Privacy Policy</a>
               <a href="#" className="hover:text-primary transition-colors">Terms of Service</a>
             </div>
+          </div>
+          <div className="text-center mt-4">
+            <a 
+              href="https://lumierwebdev.com" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="text-sm text-[#D4AF37] hover:text-[#F4D03F] transition-colors font-display font-semibold"
+            >
+              Made by Lumiere Web Dev
+            </a>
           </div>
         </div>
       </div>

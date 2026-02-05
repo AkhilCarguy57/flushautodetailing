@@ -8,7 +8,7 @@ import {
 const faqs = [
   {
     question: "How long does a full detail take?",
-    answer: "A full interior and exterior detail typically takes 3-5 hours depending on the size and condition of your vehicle. Paint correction and ceramic coating services may take longer.",
+    answer: "A full interior and exterior detail typically takes 3-5 hours depending on the size and condition of your vehicle. Rain Repellant and ceramic coating services may take longer.",
   },
   {
     question: "Do you offer mobile detailing?",
@@ -16,7 +16,7 @@ const faqs = [
   },
   {
     question: "How is pricing calculated?",
-    answer: "Pricing is based on vehicle size, condition, and the services you choose. We offer packages ranging from basic wash and wax to full paint correction and ceramic coating. Contact us for a free quote.",
+    answer: "Pricing is based on vehicle size, condition, and the services you choose. We offer packages ranging from basic wash and wax to full Rain Repellant and ceramic coating. Contact us for a free quote.",
   },
   {
     question: "What products do you use?",

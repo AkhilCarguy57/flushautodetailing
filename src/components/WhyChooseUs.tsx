@@ -52,22 +52,6 @@ const WhyChooseUs = () => {
               Our team uses only premium products and proven techniques to deliver 
               results that exceed expectations.
             </p>
-
-            {/* Stats */}
-            <div className="grid grid-cols-3 gap-6">
-              <div className="text-center p-4 bg-card rounded-xl shadow-sm">
-                <p className="font-display text-3xl lg:text-4xl font-bold text-primary">1K+</p>
-                <p className="text-muted-foreground text-sm mt-1">Cars Detailed</p>
-              </div>
-              <div className="text-center p-4 bg-card rounded-xl shadow-sm">
-                <p className="font-display text-3xl lg:text-4xl font-bold text-primary">5+</p>
-                <p className="text-muted-foreground text-sm mt-1">Years Experience</p>
-              </div>
-              <div className="text-center p-4 bg-card rounded-xl shadow-sm">
-                <p className="font-display text-3xl lg:text-4xl font-bold text-primary">100%</p>
-                <p className="text-muted-foreground text-sm mt-1">Satisfaction</p>
-              </div>
-            </div>
           </div>
 
           {/* Right Grid */}
