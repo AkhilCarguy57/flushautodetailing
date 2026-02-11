@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
+import ContactForm from "@/components/ContactForm";
 import { Phone, Mail, MapPin } from "lucide-react";
 
 const Contact = () => {
@@ -56,6 +57,15 @@ const Contact = () => {
                       We come to you!
                     </p>
                   </div>
+                </div>
+
+                {/* Contact Form */}
+                <div className="bg-card border border-border rounded-xl p-8 mb-12">
+                  <h3 className="font-display text-2xl font-semibold mb-2">Send us a message</h3>
+                  <p className="text-muted-foreground mb-6">
+                    Fill out the form below and we'll get back to you shortly.
+                  </p>
+                  <ContactForm />
                 </div>
 
                 {/* Additional Info Section */}
